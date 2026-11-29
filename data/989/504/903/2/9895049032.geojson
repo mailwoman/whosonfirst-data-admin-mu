@@ -9,6 +9,18 @@
     "geom:bbox":"57.51221,-20.22539,57.51221,-20.22539",
     "geom:latitude":-20.22539,
     "geom:longitude":57.51221,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Gentilly",
+    "gn:country_code":"MU",
+    "gn:dem":355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12168299,
+    "gn:latitude":-20.22539,
+    "gn:longitude":57.51221,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Gentilly",
+    "gn:timezone":"Indian/Mauritius",
     "iso:country":"MU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85674953 (Moka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12168299: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12168299"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895049032,
-    "wof:lastmodified":1795735208,
+    "wof:lastmodified":1795932924,
     "wof:name":"Gentilly",
     "wof:parent_id":85674953,
     "wof:placetype":"locality",
