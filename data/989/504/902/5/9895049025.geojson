@@ -9,6 +9,18 @@
     "geom:bbox":"57.57222,-20.16764,57.57222,-20.16764",
     "geom:latitude":-20.16764,
     "geom:longitude":57.57222,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Boulingrin",
+    "gn:country_code":"MU",
+    "gn:dem":172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12168279,
+    "gn:latitude":-20.16764,
+    "gn:longitude":57.57222,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Boulingrin",
+    "gn:timezone":"Indian/Mauritius",
     "iso:country":"MU",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85674957 (Pamplemousses), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12168279: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12168279"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895049025,
-    "wof:lastmodified":1795735208,
+    "wof:lastmodified":1795932924,
     "wof:name":"Boulingrin",
     "wof:parent_id":85674957,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"57.45952,-20.19324,57.45952,-20.19324",
     "geom:latitude":-20.19324,
     "geom:longitude":57.45952,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Richelieu",
+    "gn:country_code":"MU",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12168288,
+    "gn:latitude":-20.19324,
+    "gn:longitude":57.45952,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Richelieu",
     "gn:population":9178,
+    "gn:timezone":"Indian/Mauritius",
     "iso:country":"MU",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674983 (Rivi\u00e8re Noire), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12168288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12168288"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895049029,
-    "wof:lastmodified":1795735208,
+    "wof:lastmodified":1795932924,
     "wof:name":"Richelieu",
     "wof:parent_id":85674983,
     "wof:placetype":"locality",
